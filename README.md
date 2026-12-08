@@ -7,7 +7,7 @@
 *No timer. No cloud. A GNOME Shell extension that does one thing.*
 
 [![build](https://github.com/essembeh/daily-time-tracker/actions/workflows/build.yml/badge.svg)](https://github.com/essembeh/daily-time-tracker/actions/workflows/build.yml)
-[![GNOME Shell 50](https://img.shields.io/badge/GNOME%20Shell-50-4A86CF?logo=gnome&logoColor=white)](https://release.gnome.org/)
+[![GNOME Shell 50 | 51](https://img.shields.io/badge/GNOME%20Shell-50%20%7C%2051-4A86CF?logo=gnome&logoColor=white)](https://release.gnome.org/)
 [![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
 
 </div>

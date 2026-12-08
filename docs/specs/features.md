@@ -5,7 +5,7 @@ préparer une facturation à l'heure.
 
 - **Statut** : draft
 - **Date** : 2026-11-09
-- **Cible** : GNOME Shell 50 (NixOS 26.05)
+- **Cible** : GNOME Shell 50 (NixOS 26.05) et 51
 
 > Cette spec est rédigée et itérée **en français**. Le reste du dépôt (code,
 > commentaires, commits, README) est **en anglais**.
@@ -485,8 +485,10 @@ données (§3.3). `max-hours` est un plafond **par projet** (§4.4). Un
 
 ## 7. Contraintes techniques
 
-- **GNOME Shell 50**, extension ESM (`import`/`export`), `metadata.json` avec
-  `"shell-version": ["50"]`.
+- **GNOME Shell 50 et 51**, extension ESM (`import`/`export`), `metadata.json` avec
+  `"shell-version": ["50", "51"]`.
+- Dette 51 : `key-press-event` (saisies, Échap) est déprécié au profit de
+  `Clutter.KeyController` ; à migrer quand le support de 50 sera abandonné.
 - Structure inspirée de **`minibar`** (mise en page du dépôt, tooling, build, lint,
   packaging).
 - **i18n** : tous les libellés passent par `gettext`. Dates et noms de jours/mois
